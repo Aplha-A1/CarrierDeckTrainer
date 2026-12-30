@@ -1,0 +1,30 @@
+﻿Carrier Deck Trainer v0.9.2
+Steam 1.1.4 · Build 17101646 · Windows x64 · .NET Framework 4.8
+
+Run CarrierDeckTrainer.exe outside the game folder. Launch Carrier Deck as usual through Steam. Either program can start first. Use the same standard Windows account for both. There is no need to change launch options, install a plugin or remove a language patch.
+
+Choose EN or 中 in the title bar. The trainer changes language immediately and remembers your choice. Your game, Windows and Steam keep their existing languages.
+
+Default hotkeys
+
+F1   Unlimited Carrier Health       F2   Unlimited Aircraft Health
+F3   Fast Servicing                 F4   Fast Repositioning
+F5   Fast Ground Support            F6   Fast Takeoff & Landing
+F7   Fast Deck Repair               F8   Enable All
+F9   Disable All
+
+Controls become available after entering a level. Click a switch or press its hotkey. Green indicates verified activity or protection. Amber indicates a pending request. While paused, local speed boosts wait for play to resume. The enabled count only includes verified options. Press the same key again to cancel a pending request or use F9 to cancel all. When switching levels with requests still active, only Disable All stays available through its shortcut, main button and tray menu. If a switch says it is restoring the original speed, using it again re-enables the feature.
+
+F3 through F7 have separate speed selectors. Each defaults to 10×. Select 2×, 5×, 10×, 20×, 50× or Near Instant. Changing a speed does not turn on an option. Speed limits preserve the game's intermediate steps. Short actions may take about the same time at the top two settings.
+
+Operating notes
+
+• F1 and F2 cover recognized combat damage. Accidents, fire, equipment faults, mission wear and scripted failures can still occur. Turn off protection for tutorials that require damage.
+• F3 speeds up work on aircraft, including repairs, refueling and loadouts. F4 covers aircraft taxiing and shared elevator movement. F5 covers crew travel and cargo truck movement. You still operate elevators as required.
+• F6 acts on authorized departures and final landings. Keep the landing strip clear and move recovered aircraft to parking. Normal missions, return queues, safety checks and catapult reset delays still apply.
+• F7 speeds up repairs to malfunctioning deck equipment and firefighting once the assigned crew are on site. Use F5 separately to speed up their travel. F7 leaves hull health, aircraft servicing and debris removal to their respective systems.
+• The game can still save progress and award achievements during play. The trainer does not edit saves or Steam statistics.
+
+Use Hotkey Settings to change shortcuts. If an existing shortcut occupies a new default, the trainer keeps the old binding and assigns an available key. Check the displayed key labels. Preferences are stored in %LOCALAPPDATA%\CarrierDeckTrainer\settings.ini. The tray icon restores the window on left click and offers Disable All and Exit on right click. Diagnostics includes technical log entries in Chinese and internal identifiers.
+
+Close the trainer normally to restore temporary parameters. Force-quitting it may leave effects in the current game process. Completed actions are retained. Restarting the game clears all seven switches.

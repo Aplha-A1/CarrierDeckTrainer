@@ -1,0 +1,11 @@
+/build/
+*.exe
+*.dll
+*.pdb
+*.log
+*.ini
+*.zip
+*.user
+*.suo
+/.vs/
+/rollback/
